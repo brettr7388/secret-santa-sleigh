@@ -1,0 +1,6 @@
+proof/
+*.mp4
+node_modules/
+.wrangler/
+.bak*
+*.bak*

@@ -1,0 +1,6 @@
+{
+  "name": "secret-santa-sleigh",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/draw.test.mjs", "start": "python3 -m http.server 4311 --bind 127.0.0.1" }
+}
